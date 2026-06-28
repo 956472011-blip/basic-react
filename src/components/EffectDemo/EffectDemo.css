@@ -1,0 +1,48 @@
+﻿/* EffectDemo 样式 */
+.effect-demo {
+  display: grid;
+  gap: 18px;
+}
+
+.effect-demo > h2 {
+  margin-bottom: 0;
+}
+
+.demo-sub-card {
+  border: 1px solid var(--border);
+  border-radius: 8px;
+  background: var(--surface);
+  box-shadow: var(--shadow);
+  padding: 20px;
+}
+
+.demo-sub-card h4 {
+  margin: 0 0 10px;
+  font-size: 16px;
+  color: var(--accent);
+}
+
+.demo-sub-card p {
+  margin: 6px 0;
+}
+
+.button-group {
+  display: flex;
+  gap: 10px;
+  flex-wrap: wrap;
+}
+
+.timer-running {
+  color: var(--success);
+  font-weight: 700;
+}
+
+.timer-display {
+  color: var(--accent);
+  font-weight: 700;
+}
+
+.error-text {
+  color: var(--danger);
+  font-weight: 600;
+}

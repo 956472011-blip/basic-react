@@ -1,24 +1,35 @@
-import { useState } from 'react'
-interface BasicStateProps {
-    title: string
-    render?: () => React.ReactNode  
+import { useState } from 'react';
+
+interface Person {
+	name: string;
+	age: number;
 }
-   
-   export  const BasicState = (props:BasicStateProps)=>{
-       const [person, setPerson] = useState({ name: 'John', age: 20 })    
-       
-        const age = person.age;
-        const name = person.name;
 
-        const handleAdd = () => {
-          setPerson((prev) => {
-            return {
-              ...prev,
-              age: prev.age + 1,
-              name: prev.name + '1'
-            }
-          })
-        }
+const initialPerson: Person = {
+	name: 'Chen',
+	age: 20
+};
 
-        return <div>  你现在多少岁: {age} {name} <button onClick={handleAdd}>点击</button></div>
-    }   
+export function BasicState() {
+	const [person, setPerson] = useState<Person>(initialPerson);
+
+	const handleAdd = () => {
+		setPerson(prev => {
+			return {
+				...prev,
+				age: prev.age + 1
+			};
+		});
+	};
+
+	return (
+		<div className="demo-panel">
+			<p>
+				{person.name} 今年 <strong>{person.age}</strong> 岁
+			</p>
+			<button className="primary-button" onClick={handleAdd}>
+				年龄 +1
+			</button>
+		</div>
+	);
+}
