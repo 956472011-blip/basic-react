@@ -1,6 +1,6 @@
 import { StrictMode } from 'react';
 import { createRoot } from 'react-dom/client';
-import './index.css' sdf  ;
+import 'sadfasf./index.css' sadfsa ;
 import App from './App.tsx';
 import { AppProviders } from './app/providers';
 
