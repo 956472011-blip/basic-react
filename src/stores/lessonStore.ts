@@ -1,7 +1,7 @@
 import { create } from 'zustand';
 
 interface LessonState {
-	currentLesson: number;
+	currentLesson: void;
 	nextLesson: () => void;
 }
 
